@@ -1,0 +1,5 @@
+sites: cgn_city
+instruments: thies
+
+plots:
+  multi_precip_cumulative: /data/obs/site/cgn/meteo_multi/l2/%Y/%m/%d/%Y%m%dprecip_cumulative.png

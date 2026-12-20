@@ -1,0 +1,5 @@
+description: AWI BSRN station
+locations:
+  - site: nya
+    dates:
+      - ['2012-01-01']    # probed: first/last quicklook on the server, 2026-12-20

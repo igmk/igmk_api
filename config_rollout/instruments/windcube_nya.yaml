@@ -1,0 +1,5 @@
+description: AWI WindCube 200 Doppler Wind Lidar
+locations:
+  - site: nya
+    dates:
+      - ['2013-01-01', '2022-02-07']    # probed: first/last quicklook on the server, 2026-12-20

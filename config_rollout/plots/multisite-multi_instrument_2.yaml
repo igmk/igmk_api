@@ -1,0 +1,5 @@
+sites: [jue, cgn_city]
+instruments: [joyhat, foghat, tophat]
+
+plots:
+  multi_mwr_iwv: /data/campaigns/vital2/site/multi/mwr_iwv/IWV_statistics_vital_%Y%m%d.png

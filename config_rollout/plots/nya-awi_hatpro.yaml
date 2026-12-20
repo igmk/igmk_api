@@ -1,0 +1,19 @@
+# Converted from main:app/scrapers/plotlist_nya (the old frontend's dataStrings).
+sites: nya
+instruments: awi_hatpro
+base: https://atmos.meteo.uni-koeln.de/~hatpro/nya/VAPs/Tq_profiles/%y%m/
+
+plots:
+  nya_awi_hatpro_iwv_dev_scan: https://atmos.meteo.uni-koeln.de/~hatpro/nya/VAPs/scans/%y%m/%Y%m%d_IWVdevmean.png
+  nya_awi_hatpro_iwv_lwp: https://atmos.meteo.uni-koeln.de/~hatpro/nya/IWV_LWP/%y%m/%y%m%d_nya_l2a.png
+  nya_awi_hatpro_iwv_scan: https://atmos.meteo.uni-koeln.de/~hatpro/nya/VAPs/scans/%y%m/%y%m%d_nya_l2a_iwv_aztp.png
+  nya_awi_hatpro_lwp_scan: https://atmos.meteo.uni-koeln.de/~hatpro/nya/VAPs/scans/%y%m/%y%m%d_nya_l2a_lwp_aztp.png
+  nya_awi_hatpro_q_prof: '%y%m%d_nya_l2c_qiwv.png'
+  nya_awi_hatpro_qualityflags: https://atmos.meteo.uni-koeln.de/~hatpro/nya/TB/%y%m/%y%m%d_nya_flag.png
+  nya_awi_hatpro_rh_prof: '%y%m%d_nya_l2c_rhlwp.png'
+  nya_awi_hatpro_spectrum: https://atmos.meteo.uni-koeln.de/~hatpro/nya/TB/%y%m/%y%m%d_nya_l1_sp.png
+  nya_awi_hatpro_t_prof: '%y%m%d_nya_l2c_t.png'
+  nya_awi_hatpro_tb: https://atmos.meteo.uni-koeln.de/~hatpro/nya/TB/%y%m/%y%m%d_nya_l1.png
+  nya_awi_hatpro_tbx_ret: /data/obs/site/nya/nyhat/tbx_ret/%y%m/%Y%m%d_tbx_ret_nyhat.png
+  nya_awi_hatpro_tpot_prof: '%y%m%d_nya_l2c_tpot.png'
+  nya_hatpro_webcam: https://atmos.meteo.uni-koeln.de/~hatpro/nya/cam_comp_nyhat/%Y/%m/%d/%Y%m%d_nya_nyhat_camComposite.jpg

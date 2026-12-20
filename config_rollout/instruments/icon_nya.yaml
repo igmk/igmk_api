@@ -1,0 +1,5 @@
+description: ICON-LEM
+locations:
+  - site: nya
+    dates:
+      - ['2019-12-07']    # probed: first/last quicklook on the server, 2026-12-20

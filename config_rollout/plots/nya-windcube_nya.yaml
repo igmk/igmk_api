@@ -1,0 +1,11 @@
+# Converted from main:app/scrapers/plotlist_nya (the old frontend's dataStrings).
+sites: nya
+instruments: windcube_nya
+base: https://atmos.meteo.uni-koeln.de/~hatpro/nya/windcube200/data/l1/%Y/%m/%d/
+
+plots:
+  nya_awi_windcube_wind_cnr_histogram: '%Y%m%d_nya_cnr_histo.png'
+  nya_awi_windcube_wind_color: '%Y%m%d_nya_wind_color.png'
+  nya_awi_windcube_wind_profiles: '%Y%m%d_nya_prof.png'
+  nya_awi_windcube_wind_vad_chart: '%Y%m%d_nya_vad_chart.png'
+  nya_awi_windcube_wind_vertical: '%Y%m%d_nya_wind_w.png'

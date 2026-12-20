@@ -112,6 +112,11 @@ Order matters: put the spans **oldest first**. An entry with only a start date
 means the instrument is currently on site, and that is what decides whether it
 appears under the site today — so it has to be the last one.
 
+A location may also carry `height_offset: -32` (metres). Use it when an
+instrument's own site was merged into a bigger one: the offset is how far the
+instrument sits above (or, if negative, below) the altitude of the site it is now
+listed under.
+
 ---
 
 ## Adding a site

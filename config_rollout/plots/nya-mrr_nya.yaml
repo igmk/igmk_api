@@ -1,0 +1,8 @@
+# Converted from main:app/scrapers/plotlist_nya (the old frontend's dataStrings).
+sites: nya
+instruments: mrr_nya
+base: https://atmos.meteo.uni-koeln.de/~hatpro/nya/mrr/level1/%Y/%m/
+
+plots:
+  nya_mrr_avedata: '%Y%m%d_nya_mrr_ave.png'
+  nya_mrr_improtoo: '%Y%m%d_nya_mrr_improtoo.png'

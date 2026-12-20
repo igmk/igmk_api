@@ -1,0 +1,8 @@
+description: GRaWAC
+locations:
+  - site: nya
+    dates:
+      - ['2025-01-25', '2025-03-04']    # probed: first/last quicklook on the server, 2026-12-20
+  - site: jue
+    dates:
+      - ['2026-05-21']

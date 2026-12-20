@@ -1,0 +1,7 @@
+description: Meteorological Tower at Jülich
+wiki: https://atmos.meteo.uni-koeln.de/ag_crewell/doku.php?id=instruments:tower:tower
+locations:
+  - site: jue
+    height_offset: -20      # former jue_tower (91 m) vs JOYCE (111 m)
+    dates:
+      - ['2006-01-01']

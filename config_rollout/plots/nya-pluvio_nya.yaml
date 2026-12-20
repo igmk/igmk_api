@@ -1,0 +1,7 @@
+# Converted from main:app/scrapers/plotlist_nya (the old frontend's dataStrings).
+sites: nya
+instruments: pluvio_nya
+base: https://atmos.meteo.uni-koeln.de/~hatpro/nya/pluvio/level1/%y%m/
+
+plots:
+  nya_pluvio_corrected_accumulated_precipitation: pluvio_nya_accum_corrected_%Y%m%d.png

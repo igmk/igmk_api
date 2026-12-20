@@ -1,0 +1,17 @@
+# Converted from main:app/scrapers/plotlist_nya (the old frontend's dataStrings).
+sites: nya
+instruments: joyrad_94
+base: https://atmos.meteo.uni-koeln.de/~hatpro/nya/joyrad94/level1/%y%m/
+
+plots:
+  nya_cloud_radar_webcam: https://atmos.meteo.uni-koeln.de/~hatpro/nya/cam_comp_joyrad94/%Y/%m/%d/%Y%m%d_nya_joyrad94_camComposite.jpg
+  nya_dwr_nyrad35_joyrad94:
+    instruments: [joyrad_94, nyrad35]
+    daily: /data/obs/site/nya/dwr/l1/%Y/%m/%d/nya_ka_w_DWR_%Y%m%d.png
+  nya_joyrad94_metstation: '%Y%m%d_JoyRad94_metstation.png'
+  nya_joyrad94_overview: '%y%m%d_nya_l1_joyrad94.png'
+  nya_joyrad94_status: joyrad94_status%Y%m%d.png
+  nya_joyrad_mrr_dwr:
+    instruments: [joyrad_94, mrr_nya]
+    daily: https://atmos.meteo.uni-koeln.de/~hatpro/nya/joyrad_MRR_DWR/Joyrad_MRR_DWR_%Y%m%d.png
+  nya_radar_snowfall_rate: https://atmos.meteo.uni-koeln.de/~hatpro/nya/VAPs/snowfallrate/%y%m/radar_snowfallrate_nya_%Y%m%d.png

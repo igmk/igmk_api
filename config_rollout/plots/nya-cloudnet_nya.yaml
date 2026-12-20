@@ -1,0 +1,19 @@
+# Converted from main:app/scrapers/plotlist_nya (the old frontend's dataStrings).
+sites: nya
+instruments: cloudnet_nya
+base: https://atmos.meteo.uni-koeln.de/~hatpro/nya/VAPs/cloud_microphysics/%y%m/
+
+plots:
+  nya_cmp_iwc_hogan_2006: '%Y%m%d_IWC_Hogan_2006.png'
+  nya_cmp_lwc_frisch_1998: '%Y%m%d_LWC_Frisch_1998.png'
+  nya_cmp_lwc_scaled_adiab: '%Y%m%d_LWC_scaled_adiab.png'
+  nya_cmp_reff_ice_delanoe_2007: '%Y%m%d_reffice_Delanoe_2007.png'
+  nya_cmp_reff_liq_frisch_2002: '%Y%m%d_reffliq_Frisch_2002.png'
+  nya_cn_classification: https://atmos.meteo.uni-koeln.de/~hatpro/nya/VAPs/cloudnet/classification/%y%m/%Y%m%d_ny-alesund_classification.png
+  nya_cn_drizzle: https://atmos.meteo.uni-koeln.de/~hatpro/nya/VAPs/cloudnet/drizzle/%y%m/%Y%m%d_ny-alesund_drizzle.png
+  nya_cn_drizzle_status: https://atmos.meteo.uni-koeln.de/~hatpro/nya/VAPs/cloudnet/drizzle/%y%m/%Y%m%d_ny-alesund_drizzle_status.png
+  nya_cn_iwc_z_t_method: https://atmos.meteo.uni-koeln.de/~hatpro/nya/VAPs/cloudnet/iwc-Z-T-method/%y%m/%Y%m%d_ny-alesund_iwc-Z-T-method.png
+  nya_cn_iwc_z_t_method_status: https://atmos.meteo.uni-koeln.de/~hatpro/nya/VAPs/cloudnet/iwc-Z-T-method/%y%m/%Y%m%d_ny-alesund_iwc-Z-T-method_status.png
+  nya_cn_measurements: https://atmos.meteo.uni-koeln.de/~hatpro/nya/VAPs/cloudnet/measurements/%y%m/%Y%m%d_ny-alesund_measurements.png
+  nya_cn_scaled_adiabatic_lwc: https://atmos.meteo.uni-koeln.de/~hatpro/nya/VAPs/cloudnet/lwc-scaled-adiabatic/%y%m/%Y%m%d_ny-alesund_lwc-scaled-adiabatic.png
+  nya_cn_scaled_adiabatic_lwc_status: https://atmos.meteo.uni-koeln.de/~hatpro/nya/VAPs/cloudnet/lwc-scaled-adiabatic/%y%m/%Y%m%d_ny-alesund_lwc-scaled-adiabatic_status.png

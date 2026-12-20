@@ -1,0 +1,13 @@
+# Converted from main:app/scrapers/plotlist_nya (the old frontend's dataStrings).
+sites: nya
+instruments: parsivel_nya
+base: https://atmos.meteo.uni-koeln.de/~hatpro/nya/parsivel/level1/%Y/%m/
+
+plots:
+  nya_parsivel_overview: parsivel_overview_%Y%m%d_nya.png
+  nya_parsivel_pluvio_mrr_accumulated_precipitation:
+    instruments: [parsivel_nya, pluvio_nya, mrr_nya]
+    daily: accum_pars_plu_mrr_%Y%m%d_nya.png
+  nya_parsivel_pluvio_mrr_precipitation_rate:
+    instruments: [parsivel_nya, pluvio_nya, mrr_nya]
+    daily: rr_pars_plu_mrr_%Y%m%d_nya.png

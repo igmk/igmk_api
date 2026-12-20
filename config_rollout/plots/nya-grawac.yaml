@@ -1,0 +1,11 @@
+# Converted from main:app/scrapers/plotlist_nya (the old frontend's dataStrings).
+sites: nya
+instruments: grawac
+base: https://atmos.meteo.uni-koeln.de/~hatpro/nya/grawac/level1/%y%m/
+
+plots:
+  nya_awi_karl_grawac: '%y%m%d_nya_l1_grawac_karl.png'
+  nya_awi_karl_grawac_zoom: '%y%m%d_nya_l1_grawac_karl_zoom.png'
+  nya_grawac_metstation: '%Y%m%d_grawac_metstation.png'
+  nya_grawac_overview: '%y%m%d_nya_l1_grawac.png'
+  nya_grawac_status: grawac_status%Y%m%d.png

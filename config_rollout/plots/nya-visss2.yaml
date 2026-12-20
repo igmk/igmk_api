@@ -1,0 +1,9 @@
+# Converted from main:app/scrapers/plotlist_nya (the old frontend's dataStrings).
+sites: nya
+instruments: visss2
+base: https://monsun.meteo.uni-leipzig.de/~drops/quicklooks/nyaalesund/visss/level1detect/%Y/
+
+plots:
+  nya_visss2_level1detect_follower: level1detect_V1_nyaalesund_follower_%Y%m%d.png
+  nya_visss2_level1detect_leader: level1detect_V1_nyaalesund_leader_%Y%m%d.png
+  nya_visss2_level2match: https://monsun.meteo.uni-leipzig.de/~drops/quicklooks/nyaalesund/visss/level2match/%Y/level2match_V1_nyaalesund_%Y%m%d.png

@@ -1,0 +1,10 @@
+# Converted from main:app/scrapers/plotlist_nya (the old frontend's dataStrings).
+sites: nya
+instruments: rs_nya
+base: https://atmos.meteo.uni-koeln.de/~hatpro/nya/radiosonde/level1/%y%m/
+
+plots:
+  nya_awi_gruan_12sonde_stuve: 01004_ny-alesund_%Y%m%d_12.png
+  nya_awi_gruan_12sonde_t_hum: rs_nya_%Y%m%d_12.png
+  nya_awi_gruan_12sonde_wind: NYA_RS_wind_%Y%m%d_12.png
+  nya_awi_gruan_allsondes_thetav: rs_thetav_nya_%Y%m%d.png

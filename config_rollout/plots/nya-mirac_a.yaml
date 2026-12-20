@@ -1,0 +1,9 @@
+# Converted from main:app/scrapers/plotlist_nya (the old frontend's dataStrings).
+sites: nya
+instruments: mirac_a
+base: https://atmos.meteo.uni-koeln.de/~hatpro/nya/mirac-a/level1/%y%m/
+
+plots:
+  nya_mirac_a_metstation: '%Y%m%d_mirac_metstation.png'
+  nya_mirac_a_overview: '%y%m%d_nya_l1_mirac-a.png'
+  nya_mirac_a_status: mirac-a_status%Y%m%d.png

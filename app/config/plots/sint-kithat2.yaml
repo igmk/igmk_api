@@ -1,0 +1,22 @@
+sites: sint
+instruments: kithat2
+base: /data/obs/campaigns/vital2/site/sinthern/mwr/
+
+plots:
+  kithat2_elaz: 'level1/%Y/%m/%d/%Y%m%d_sinthern_sen.png'
+  kithat2_eqpot_t: 'level2/%Y/%m/%d/%Y%m%d_sinthern_equivalent_potential_temperature.png'
+  kithat2_flag: 'level1/%Y/%m/%d/%Y%m%d_sinthern_quality_flag.png'
+  kithat2_hkd: 'level1/%Y/%m/%d/%Y%m%d_sinthern_hkd.png'
+  kithat2_irt: 'level1/%Y/%m/%d/%Y%m%d_sinthern_irt.png'
+  kithat2_iwv: 'level2/%Y/%m/%d/%Y%m%d_sinthern_iwv.png'
+  kithat2_iwv_scan: 'level2/%Y/%m/%d/%Y%m%d_sinthern_iwv_scan.png'
+  kithat2_lwp: 'level2/%Y/%m/%d/%Y%m%d_sinthern_lwp.png'
+  kithat2_lwp_scan: 'level2/%Y/%m/%d/%Y%m%d_sinthern_lwp_scan.png'
+  kithat2_met_dyn: 'level1/%Y/%m/%d/%Y%m%d_sinthern_met2.png'
+  kithat2_met_tq: 'level1/%Y/%m/%d/%Y%m%d_sinthern_met.png'
+  kithat2_pot_t: 'level2/%Y/%m/%d/%Y%m%d_sinthern_potential_temperature.png'
+  kithat2_q: 'level2/%Y/%m/%d/%Y%m%d_sinthern_absolute_humidity.png'
+  kithat2_rh: 'level2/%Y/%m/%d/%Y%m%d_sinthern_relative_humidity.png'
+  kithat2_t: 'level2/%Y/%m/%d/%Y%m%d_sinthern_temperature.png'
+  kithat2_tb: 'level1/%Y/%m/%d/%Y%m%d_sinthern_tb.png'
+  kithat2_tb_spec: 'level1/%Y/%m/%d/%Y%m%d_sinthern_tb_spectrum.png'

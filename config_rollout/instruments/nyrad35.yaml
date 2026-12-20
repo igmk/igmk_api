@@ -1,0 +1,5 @@
+description: NyRAD-35 Ka-band cloud radar
+locations:
+  - site: nya
+    dates:
+      - ['2021-10-06']    # probed: first/last quicklook on the server, 2026-12-20

@@ -1,0 +1,7 @@
+# Converted from main:app/scrapers/plotlist_nya (the old frontend's dataStrings).
+sites: nya
+instruments: cl51_nya
+base: https://atmos.meteo.uni-koeln.de/~hatpro/nya/cl51/level1/%y%m/
+
+plots:
+  nya_awi_cl51_backscatter: '%Y%m%d_ny-alesund_cl51.png'

@@ -1,0 +1,11 @@
+description: TOPHAT HATPRO
+wiki: https://atmos.meteo.uni-koeln.de/ag_crewell/doku.php?id=instruments:tophat:tophat
+locations:
+  - site: jue
+    dates:
+      - ['2010-07-22', '2024-07-16']
+      - ['2026-10-28']
+  - site: cgn_city
+    height_offset: -32      # former cgn_bio (18 m) vs citystation (50 m)
+    dates:
+      - ['2024-07-24', '2024-10-17']

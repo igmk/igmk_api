@@ -1,0 +1,5 @@
+description: Cloudnet
+locations:
+  - site: nya
+    dates:
+      - ['2016-06-10']    # probed: first/last quicklook on the server, 2026-12-20

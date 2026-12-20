@@ -1,0 +1,6 @@
+description: UAS Mobile
+locations:
+  - site: cgn_city
+    height_offset: -32      # former cgn_bio (18 m) vs citystation (50 m)
+    dates:
+      - ['2026-06-01']

@@ -1,0 +1,22 @@
+sites: jue
+instruments: tophat
+base: /data/obs/site/jue/tophat/actris/level2/%Y/%m/%d/
+
+plots:
+  juelich_elaz: /data/obs/site/jue/tophat/actris/level1/%Y/%m/%d/%Y%m%d_juelich_sen.png
+  juelich_eqpot_t: '%Y%m%d_juelich_equivalent_potential_temperature.png'
+  juelich_flag: /data/obs/site/jue/tophat/actris/level1/%Y/%m/%d/%Y%m%d_juelich_quality_flag.png
+  juelich_hkd: /data/obs/site/jue/tophat/actris/level1/%Y/%m/%d/%Y%m%d_juelich_hkd.png
+  juelich_irt: /data/obs/site/jue/tophat/actris/level1/%Y/%m/%d/%Y%m%d_juelich_irt.png
+  juelich_iwv: '%Y%m%d_juelich_iwv.png'
+  juelich_iwv_scan: '%Y%m%d_juelich_iwv_scan.png'
+  juelich_lwp: '%Y%m%d_juelich_lwp.png'
+  juelich_lwp_scan: '%Y%m%d_juelich_lwp_scan.png'
+  juelich_met_dyn: /data/obs/site/jue/tophat/actris/level1/%Y/%m/%d/%Y%m%d_juelich_met2.png
+  juelich_met_tq: /data/obs/site/jue/tophat/actris/level1/%Y/%m/%d/%Y%m%d_juelich_met.png
+  juelich_pot_t: '%Y%m%d_juelich_potential_temperature.png'
+  juelich_q: '%Y%m%d_juelich_absolute_humidity.png'
+  juelich_rh: '%Y%m%d_juelich_relative_humidity.png'
+  juelich_t: '%Y%m%d_juelich_temperature.png'
+  juelich_tb: /data/obs/site/jue/tophat/actris/level1/%Y/%m/%d/%Y%m%d_juelich_tb.png
+  juelich_tb_spec: /data/obs/site/jue/tophat/actris/level1/%Y/%m/%d/%Y%m%d_juelich_tb_spectrum.png

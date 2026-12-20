@@ -1,0 +1,8 @@
+description: FOGHAT HATPRO
+wiki: https://atmos.meteo.uni-koeln.de/ag_crewell/doku.php?id=instruments:foghat:foghat
+locations:
+  - site: cgn_city
+    height_offset: -32      # former cgn_bio (18 m) vs citystation (50 m)
+    dates:
+      - ['2021-03-01', '2024-06-30']
+      - ['2026-06-01']

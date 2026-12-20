@@ -1,0 +1,5 @@
+description: MiRAC-P microwave radiometer
+locations:
+  - site: nya
+    dates:
+      - ['2017-08-02', '2018-05-17']    # probed: first/last quicklook on the server, 2026-12-20

@@ -1,0 +1,14 @@
+# Converted from main:app/scrapers/plotlist_nya (the old frontend's dataStrings).
+sites: nya
+instruments: icon_nya
+base: https://atmos.meteo.uni-koeln.de/~hatpro/icon_lem/nya/
+
+plots:
+  nya_icon_lem_classification: '%Y-%m-%d_r600f2_Classification.png'
+  nya_icon_lem_integrals: '%Y-%m-%d_r600f2_integrated_values.png'
+  nya_icon_lem_pamtra_94ghz_radar: https://atmos.meteo.uni-koeln.de/~hatpro/pamtra_awipev/%Y%m%dall_hydropamtra94nya.png
+  nya_icon_lem_v0_meteogram: meteograms/METEOGRAM_r600f2_%Y%m%d_v0.png
+  nya_icon_lem_v1_classification: https://atmos.meteo.uni-koeln.de/~hatpro/icon_lem/nya_v1/%Y-%m-%d_r600f2_Classification.png
+  nya_icon_lem_v1_integrals: https://atmos.meteo.uni-koeln.de/~hatpro/icon_lem/nya_v1/%Y-%m-%d_r600f2_integrated_values.png
+  nya_icon_lem_v1_meteogram: meteograms/METEOGRAM_r600f2_%Y%m%d_v1.png
+  nya_icon_lem_v1_pamtra_94ghz_radar: https://atmos.meteo.uni-koeln.de/~hatpro/pamtra_awipev/%Y%m%dall_hydropamtra94nya_v1.png

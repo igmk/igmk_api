@@ -37,7 +37,7 @@ ID_PATTERN = re.compile(r"^[A-Za-z0-9._-]+$")
 
 SITE_KEYS = {"name", "description", "live_data", "lat", "lon", "altitude"}
 INSTRUMENT_KEYS = {"description", "wiki", "locations"}
-LOCATION_KEYS = {"site", "dates"}
+LOCATION_KEYS = {"site", "dates", "height_offset"}
 
 DIRECTORIES = ("plots", "instruments", "sites")
 

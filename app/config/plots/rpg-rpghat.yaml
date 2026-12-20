@@ -1,0 +1,22 @@
+sites: rpg
+instruments: rpghat
+base: /data/obs/campaigns/vital2/site/meckenheim/mwr/level2/%Y/%m/%d/
+
+plots:
+  rpghat_elaz: /data/obs/campaigns/vital2/site/meckenheim/mwr/level1/%Y/%m/%d/%Y%m%d_meckenheim_sen.png
+  rpghat_eqpot_t: '%Y%m%d_meckenheim_equivalent_potential_temperature.png'
+  rpghat_flag: /data/obs/campaigns/vital2/site/meckenheim/mwr/level1/%Y/%m/%d/%Y%m%d_meckenheim_quality_flag.png
+  rpghat_hkd: /data/obs/campaigns/vital2/site/meckenheim/mwr/level1/%Y/%m/%d/%Y%m%d_meckenheim_hkd.png
+  rpghat_irt: /data/obs/campaigns/vital2/site/meckenheim/mwr/level1/%Y/%m/%d/%Y%m%d_meckenheim_irt.png
+  rpghat_iwv: '%Y%m%d_meckenheim_iwv.png'
+  rpghat_iwv_scan: '%Y%m%d_meckenheim_iwv_scan.png'
+  rpghat_lwp: '%Y%m%d_meckenheim_lwp.png'
+  rpghat_lwp_scan: '%Y%m%d_meckenheim_lwp_scan.png'
+  rpghat_met_dyn: /data/obs/campaigns/vital2/site/meckenheim/mwr/level1/%Y/%m/%d/%Y%m%d_meckenheim_met2.png
+  rpghat_met_tq: /data/obs/campaigns/vital2/site/meckenheim/mwr/level1/%Y/%m/%d/%Y%m%d_meckenheim_met.png
+  rpghat_pot_t: '%Y%m%d_meckenheim_potential_temperature.png'
+  rpghat_q: '%Y%m%d_meckenheim_absolute_humidity.png'
+  rpghat_rh: '%Y%m%d_meckenheim_relative_humidity.png'
+  rpghat_t: '%Y%m%d_meckenheim_temperature.png'
+  rpghat_tb: /data/obs/campaigns/vital2/site/meckenheim/mwr/level1/%Y/%m/%d/%Y%m%d_meckenheim_tb.png
+  rpghat_tb_spec: /data/obs/campaigns/vital2/site/meckenheim/mwr/level1/%Y/%m/%d/%Y%m%d_meckenheim_tb_spectrum.png

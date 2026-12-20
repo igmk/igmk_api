@@ -1,0 +1,22 @@
+sites: cgn_airport
+instruments: tophat
+base: /data/obs/campaigns/vital2/site/airport/mwr/
+
+plots:
+  tophat_elaz: 'level1/%Y/%m/%d/%Y%m%d_airport_sen.png'
+  tophat_eqpot_t: 'level2/%Y/%m/%d/%Y%m%d_airport_equivalent_potential_temperature.png'
+  tophat_flag: 'level1/%Y/%m/%d/%Y%m%d_airport_quality_flag.png'
+  tophat_hkd: 'level1/%Y/%m/%d/%Y%m%d_airport_hkd.png'
+  tophat_irt: 'level1/%Y/%m/%d/%Y%m%d_airport_irt.png'
+  tophat_iwv: 'level2/%Y/%m/%d/%Y%m%d_airport_iwv.png'
+  tophat_iwv_scan: 'level2/%Y/%m/%d/%Y%m%d_airport_iwv_scan.png'
+  tophat_lwp: 'level2/%Y/%m/%d/%Y%m%d_airport_lwp.png'
+  tophat_lwp_scan: 'level2/%Y/%m/%d/%Y%m%d_airport_lwp_scan.png'
+  tophat_met_dyn: 'level1/%Y/%m/%d/%Y%m%d_airport_met2.png'
+  tophat_met_tq: 'level1/%Y/%m/%d/%Y%m%d_airport_met.png'
+  tophat_pot_t: 'level2/%Y/%m/%d/%Y%m%d_airport_potential_temperature.png'
+  tophat_q: 'level2/%Y/%m/%d/%Y%m%d_airport_absolute_humidity.png'
+  tophat_rh: 'level2/%Y/%m/%d/%Y%m%d_airport_relative_humidity.png'
+  tophat_t: 'level2/%Y/%m/%d/%Y%m%d_airport_temperature.png'
+  tophat_tb: 'level1/%Y/%m/%d/%Y%m%d_airport_tb.png'
+  tophat_tb_spec: 'level1/%Y/%m/%d/%Y%m%d_airport_tb_spectrum.png'

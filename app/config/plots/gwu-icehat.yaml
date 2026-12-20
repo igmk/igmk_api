@@ -1,0 +1,22 @@
+sites: gwu
+instruments: icehat
+base: /data/obs/campaigns/vital2/site/erftstadt/mwr/
+
+plots:
+  icehat_elaz: 'level1/%Y/%m/%d/%Y%m%d_erftstadt_sen.png'
+  icehat_eqpot_t: 'level2/%Y/%m/%d/%Y%m%d_erftstadt_equivalent_potential_temperature.png'
+  icehat_flag: 'level1/%Y/%m/%d/%Y%m%d_erftstadt_quality_flag.png'
+  icehat_hkd: 'level1/%Y/%m/%d/%Y%m%d_erftstadt_hkd.png'
+  icehat_irt: 'level1/%Y/%m/%d/%Y%m%d_erftstadt_irt.png'
+  icehat_iwv: 'level2/%Y/%m/%d/%Y%m%d_erftstadt_iwv.png'
+  icehat_iwv_scan: 'level2/%Y/%m/%d/%Y%m%d_erftstadt_iwv_scan.png'
+  icehat_lwp: 'level2/%Y/%m/%d/%Y%m%d_erftstadt_lwp.png'
+  icehat_lwp_scan: 'level2/%Y/%m/%d/%Y%m%d_erftstadt_lwp_scan.png'
+  icehat_met_dyn: 'level1/%Y/%m/%d/%Y%m%d_erftstadt_met2.png'
+  icehat_met_tq: 'level1/%Y/%m/%d/%Y%m%d_erftstadt_met.png'
+  icehat_pot_t: 'level2/%Y/%m/%d/%Y%m%d_erftstadt_potential_temperature.png'
+  icehat_q: 'level2/%Y/%m/%d/%Y%m%d_erftstadt_absolute_humidity.png'
+  icehat_rh: 'level2/%Y/%m/%d/%Y%m%d_erftstadt_relative_humidity.png'
+  icehat_t: 'level2/%Y/%m/%d/%Y%m%d_erftstadt_temperature.png'
+  icehat_tb: 'level1/%Y/%m/%d/%Y%m%d_erftstadt_tb.png'
+  icehat_tb_spec: 'level1/%Y/%m/%d/%Y%m%d_erftstadt_tb_spectrum.png'

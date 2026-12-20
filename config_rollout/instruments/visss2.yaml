@@ -1,0 +1,5 @@
+description: VISSS2 Video In Situ Snowfall Sensor
+locations:
+  - site: nya
+    dates:
+      - ['2021-12-03']    # probed: first/last quicklook on the server, 2026-12-20

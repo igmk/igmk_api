@@ -527,6 +527,12 @@ paths:
                       properties:
                         site:
                           type: string
+                        height_offset:
+                          description: >-
+                            Optional. Metres to add to the site's altitude to
+                            get the instrument's, for an instrument whose
+                            original site was merged into this one.
+                          type: number
                         dates:
                           description: >-
                             Deployment timespans as [start, end] pairs, oldest

@@ -1,0 +1,10 @@
+# Converted from main:app/scrapers/plotlist_nya (the old frontend's dataStrings).
+sites: nya
+instruments: nyrad35
+base: /data/obs/site/nya/nyrad35/l0/%Y/%m/%d/
+
+plots:
+  nya_nyrad35_metstation: '%Y%m%d_Ny-RAD35_metstation.png'
+  nya_nyrad35_overview: '%Y%m%d_Ny-RAD35_moments_overview.png'
+  nya_nyrad35_polarimetry: /data/obs/site/nya/nyrad35/l1/%Y/%m/%d/%Y%m%d_Ny-RAD35_polarimetry_overview.png
+  nya_nyrad35_status: '%Y%m%d_Ny-RAD35_status.png'
