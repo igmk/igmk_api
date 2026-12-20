@@ -1,0 +1,5 @@
+name: Longyearbyen
+description: ''
+lat: 78.22257
+lon: 15.65241
+altitude: 22.5      # surface (10 m) + building & pole (12.5 m)

@@ -1,0 +1,5 @@
+description: Micro Rain Radar
+locations:
+  - site: lyr
+    dates:
+      - ['2026-01-23']    # probed: first quicklook on the server, 2026-12-20

@@ -1,0 +1,8 @@
+# Longyearbyen plots, from the frontend's dataStrings (not in the repo's plotlist).
+sites: lyr
+instruments: mrr_lyr
+base: https://atmos.meteo.uni-koeln.de/~hatpro/lyr/mrr/level1/%Y/%m/
+
+plots:
+  lyr_mrr_avedata: '%Y%m%d_lyr_mrr_ave.png'
+  lyr_mrr_improtoo: '%Y%m%d_lyr_mrr_improtoo.png'

@@ -1,0 +1,5 @@
+description: OTT Parsivel 2
+locations:
+  - site: lyr
+    dates:
+      - ['2025-12-10']    # probed: first quicklook on the server, 2026-12-20

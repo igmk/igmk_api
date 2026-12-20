@@ -1,0 +1,8 @@
+# Longyearbyen plots, from the frontend's dataStrings (not in the repo's plotlist).
+sites: lyr
+instruments: parsivel_lyr
+base: https://atmos.meteo.uni-koeln.de/~hatpro/lyr/parsivel/level1/%Y/%m/
+
+plots:
+  lyr_parsivel_overview: parsivel_overview_%Y%m%d_lyr.png
+  lyr_parsivel_precipitation_amount: parsivel_reliability_plot_lyr_%Y%m%d.png

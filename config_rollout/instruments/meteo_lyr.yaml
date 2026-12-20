@@ -1,0 +1,5 @@
+description: UNIS ClimaVue50 weather station
+locations:
+  - site: lyr
+    dates:
+      - ['2025-12-12']    # probed: first quicklook on the server, 2026-12-20

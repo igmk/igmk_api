@@ -1,0 +1,7 @@
+# Longyearbyen plots, from the frontend's dataStrings (not in the repo's plotlist).
+sites: lyr
+instruments: meteo_lyr
+base: https://atmos.meteo.uni-koeln.de/~hatpro/lyr/meteo/%Y/%m/
+
+plots:
+  lyr_unis_climavue50: meteo_plot_%Y%m%d_lyr.png
